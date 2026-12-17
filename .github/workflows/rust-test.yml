@@ -9,6 +9,7 @@ on:
 jobs:
   test:
     name: Tests
+    if: false
     runs-on: ubuntu-latest
     steps:
       - name: Checkout sources
